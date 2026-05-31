@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MobileZone GT</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#0f172a;
+    color:white;
+    padding:20px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1511707171634-5f897ff02aa9");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+section{
+    padding:60px 10%;
+}
+
+.titulo{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.productos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+    overflow:hidden;
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+}
+
+.precio{
+    color:#2563eb;
+    font-weight:bold;
+    font-size:20px;
+}
+
+.contacto{
+    background:white;
+}
+
+form{
+    max-width:500px;
+    margin:auto;
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+}
+
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    cursor:pointer;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+<nav>
+<h2>📱 MobileZone GT</h2>
+
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#nosotros">Nosotros</a></li>
+<li><a href="#productos">Productos</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+
+</nav>
+</header>
+
+<section class="hero" id="inicio">
+<h1>MobileZone GT</h1>
+<p>Todo para tu celular en un solo lugar</p>
+<a href="#productos" class="btn">Ver Productos</a>
+</section>
+
+<section id="nosotros">
+<h2 class="titulo">Sobre Nosotros</h2>
+
+<p style="text-align:center;">
+Somos una tienda especializada en accesorios para celulares que busca brindar soluciones prácticas y modernas para el uso diario de dispositivos móviles. En MobileZone GT ofrecemos una amplia variedad de productos seleccionados por su calidad, rendimiento y diseño. 
+Nuestra misión es convertirnos en una opción confiable para quienes buscan proteger, personalizar y mejorar el funcionamiento de sus dispositivos electrónicos.
+</p>
+
+</section>
+
+<section id="productos">
+
+<h2 class="titulo">Nuestros Productos</h2>
+
+<div class="productos">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1692780256774-198bc0a3bbf0?q=80&">
+<div class="card-content">
+<h3>Funda Antigolpes</h3>
+<p>Protección resistente para tu dispositivo, manejamos variedad de estilos y colores al gusto del cliente.</p>
+<p class="precio">Q75.00</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600">
+<div class="card-content">
+<h3>Audífonos Bluetooth</h3>
+<p>Conecta tu música sin cables y disfruta de una excelente calidad de audio, batería de larga duración y un diseño moderno y cómodo.</p>
+<p class="precio">Q150.00</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=600">
+<div class="card-content">
+<h3>Cargador Rápido</h3>
+<p>Disfruta de una carga más rápida y eficiente para tu dispositivo. Ideal para uso diario, con protección contra sobrecargas y sobrecalentamiento.</p>
+<p class="precio">Q120.00</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1614399113305-a127bb2ca893?q=80">
+<div class="card-content">
+<h3>Power Bank</h3>
+<p>Batería portátil de 10000mAh.</p>
+<p class="precio">Q200.00</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="contacto" id="contacto">
+
+<h2 class="titulo">Contáctanos</h2>
+
+<form>
+
+<input type="text" placeholder="Nombre">
+
+<input type="email" placeholder="Correo Electrónico">
+
+<textarea rows="5" placeholder="Escribe tu mensaje"></textarea>
+
+<button type="submit">Enviar</button>
+
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 MobileZone GT | Proyecto Final Lógica de Sistemas</p>
+</footer>
+
+</body>
+</html>
